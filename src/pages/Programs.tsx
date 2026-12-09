@@ -105,9 +105,6 @@ const Programs = () => {
           </div>
           <nav className="header-nav hidden md:flex items-center gap-6 text-base">
             <ProgramsDropdown isActive />
-            <Button variant="ghost" onClick={() => navigate("/work")}>
-              Práce v zahraničí
-            </Button>
             <Button variant="ghost" onClick={() => navigate("/kalendar")}>Kalendář</Button>
             <Button variant="ghost" onClick={() => navigate("/about")}>
               O nás

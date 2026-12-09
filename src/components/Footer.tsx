@@ -31,13 +31,6 @@ export const Footer = () => {
           <Button
             variant="ghost"
             className="text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground"
-            onClick={() => navigate("/work")}
-          >
-            Práce v zahraničí
-          </Button>
-          <Button
-            variant="ghost"
-            className="text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground"
             onClick={() => navigate("/kalendar")}
           >
             Kalendář

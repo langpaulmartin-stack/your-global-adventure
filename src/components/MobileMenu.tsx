@@ -83,13 +83,6 @@ export const MobileMenu = () => {
           <Button
             variant="ghost"
             className="justify-start text-2xl py-7"
-            onClick={() => handleNavigation("/work")}
-          >
-            Práce v zahraničí
-          </Button>
-          <Button
-            variant="ghost"
-            className="justify-start text-2xl py-7"
             onClick={() => handleNavigation("/kalendar")}
           >
             Kalendář

@@ -8,7 +8,6 @@ import Apply from "./pages/Apply";
 import Programs from "./pages/Programs";
 import ProgramsLanding from "./pages/ProgramsLanding";
 import CountryDetail from "./pages/CountryDetail";
-import Work from "./pages/Work";
 import FAQ from "./pages/FAQ";
 import About from "./pages/About";
 import Blog from "./pages/Blog";
@@ -38,7 +37,6 @@ const App = () => (
           <Route path="/kratke-programy" element={<Programs />} />
           <Route path="/semestralni-programy" element={<Programs />} />
           <Route path="/rocni-programy" element={<Programs />} />
-          <Route path="/work" element={<Work />} />
           <Route path="/faq" element={<FAQ />} />
           <Route path="/about" element={<About />} />
           <Route path="/blog" element={<Blog />} />
