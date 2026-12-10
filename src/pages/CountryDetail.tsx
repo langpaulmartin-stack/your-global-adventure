@@ -1,3 +1,4 @@
+import ondrejChmelir from "@/assets/ondrej-chmelir.jpg";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { useNavigate, useParams } from "react-router-dom";
@@ -21,7 +22,7 @@ const consultantBySlug: Record<string, { name: string; role: string; image: stri
   "novy-zeland": {
     name: "Ondřej Chmelíř",
     role: "Konzultant pro Oceánii",
-    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop",
+    image: ondrejChmelir,
   },
   argentina: { name: "Kamila Saadatian", role: "Konzultantka", image: kamilaSaadatian },
   "velka-britanie": { name: "Kateřina Casco", role: "Konzultantka pro Velkou Británii a Irsko", image: katerinaCasco },

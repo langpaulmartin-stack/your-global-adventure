@@ -1,3 +1,4 @@
+import ondrejChmelir from "@/assets/ondrej-chmelir.jpg";
 import martinLangpaul from "@/assets/martin-langpaul.jpg";
 import kamilaSaadatian from "@/assets/kamila-saadatian.jpg";
 import katerinaCasco from "@/assets/katerina-casco.jpg";
@@ -64,7 +65,7 @@ export const consultants: Consultant[] = [
     role: "Konzultant pro Oceánii",
     description: "Práce na Novém Zélandu a v Kanadě",
     initials: "OC",
-    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop",
+    image: ondrejChmelir,
     about:
       "Specializuji se na programy v Oceánii a Kanadě. Pomáhám s pracovními pobyty Working Holiday i s dlouhodobým studiem na střední škole na Novém Zélandu a v Austrálii.",
     experience:
