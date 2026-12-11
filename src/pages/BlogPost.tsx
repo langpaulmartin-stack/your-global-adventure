@@ -11,6 +11,7 @@ import blog2 from "@/assets/blog-2.jpg";
 import blog3 from "@/assets/blog-3.jpg";
 import { Footer } from "@/components/Footer";
 import { flagPosts } from "@/data/flagPosts";
+import { cloudPost } from "@/data/cloudPost";
 
 interface BlogPost {
   id: string;
@@ -22,6 +23,7 @@ interface BlogPost {
 }
 
 const blogPosts: BlogPost[] = [
+  (({ content, ...p }) => p)(cloudPost),
   ...flagPosts.map(({ content, ...p }) => p),
   {
     id: "jak-se-pripravit-na-studium",
@@ -51,6 +53,7 @@ const blogPosts: BlogPost[] = [
 
 const blogPostsData: Record<string, any> = {
   ...Object.fromEntries(flagPosts.map((p) => [p.id, p])),
+  [cloudPost.id]: cloudPost,
   "jak-se-pripravit-na-studium": {
     title: "Jak se připravit na studium v zahraničí",
     date: "15. 1. 2025",
