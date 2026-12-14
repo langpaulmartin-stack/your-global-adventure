@@ -134,7 +134,7 @@ const About = () => {
           <div className="mb-20">
             <h2 className="text-3xl font-bold text-center mb-12">Naši konzultanti</h2>
             <div className="grid md:grid-cols-3 gap-8">
-              {consultants.map((consultant) => (
+              {consultants.filter((consultant) => !["samra-muhic", "aneta-jurankova"].includes(consultant.slug)).map((consultant) => (
                 <Card
                   key={consultant.slug}
                   onClick={() => navigate(`/konzultant/${consultant.slug}`)}
