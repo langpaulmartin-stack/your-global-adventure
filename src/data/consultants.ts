@@ -39,11 +39,11 @@ export const consultants: Consultant[] = [
     initials: "KS",
     image: kamilaSaadatian,
     about:
-      "Pracuji jako konzultantka pro studijní pobyty v Evropě a Latinské Americe. Studentům pomáhám s výběrem destinace, přípravou dokumentů i s tím, co je čeká po příletu.",
+      "Vystudovala jsem obor Cultural Studies a již více než deset let se věnuji mezikulturním výměnám. Studentům pomáhám připravit se na život v jiné kultuře a provázím je i jejich rodiče celým procesem od prvního dotazu až po odlet.",
     experience:
-      "Žila jsem několik let v Argentině a procestovala velkou část Jižní Ameriky. Mluvím plynně španělsky a mám zkušenost se životem v rodině i s místním školním systémem.",
+      "Studovala jsem ve Švédsku, strávila nějaký čas v Německu a pracovala v americkém školství. Za svou praxi jsem pomohla již mnoha středoškolákům vyjet za studiem do různých koutů světa - od Argentiny přes Francii až po Japonsko.",
     motivation:
-      "Pobyt v zahraničí mi dal víc než jakákoli učebnice — jazyk, přátele a úplně nový pohled na svět. Tohle chci předávat dál.",
+      "Studium i práce v zahraničí mi změnily život. Chci, aby co nejvíc mladých lidí dostalo stejnou příležitost, jakou jsem měla já. Když se na čas stanou součástí jiné kultury, poznají, jak se žije jinde, a přitom mohou lépe poznat i sami sebe.",
   },
   {
     slug: "aneta-jurankova",
