@@ -4,7 +4,7 @@ import flagDenikN from "@/assets/flag-denik-n.jpg";
 import flagHarlem from "@/assets/flag-harlem.webp";
 import flagHostTypes from "@/assets/flag-host-family-types.webp";
 import flagAneta from "@/assets/flag-aneta-usa.webp";
-import flagScheduleAsset from "@/assets/flag-schedule-dolphins.webp.asset.json";
+import flagSchedule from "@/assets/flag-schedule-dolphins.webp";
 
 export interface FlagPost { id: string; title: string; date: string; author: string; perex: string; image: string; content: string; }
 
@@ -15,7 +15,7 @@ export const flagPosts: FlagPost[] = [
     date: "14. 12. 2026",
     author: "Kamila Saadatian",
     perex: "Na americké střední se v rozvrhu potkávají povinné předměty a volitelné kurzy, kterým se říká electives. Jak si rozvrh sestavíš a co by tě mohlo bavit?",
-    image: flagScheduleAsset.url,
+    image: flagSchedule,
     content: "<p>Od pondělí do pátku máš v rozvrhu stejných šest předmětů. Angličtina a matika patří na americké high school mezi povinné předměty. U některých dalších si vybíráš ze dvou možností, u jiných máš volnou ruku a do rozvrhu si můžeš přidat to, co tě z nabídky školy nejvíc láká.</p><h3>Jak na to?</h3><p>Nejdřív si ujasníš, které předměty musíš absolvovat. Pak otevřeš online školní katalog (course catalog) a podíváš se, co se dá do rozvrhu přidat. U každého předmětu najdeš popis výuky a zjistíš, jestli navazuje na jiný předmět.</p><h3>Co by tě bavilo?</h3><p>Třeba v předmětu Contemporary Issues probíráš, co se právě děje v USA i ve světě. Při debatách o volbách, migraci nebo změně klimatu se učíš porovnávat zdroje, rozpoznávat zkreslení a opírat své argumenty o fakta.</p><p>V Marine Biology poznáváš život v oceánu. Součástí předmětu může být i práce v laboratoři nebo zkoumání toho, jak lidská činnost ovlivňuje mořské ekosystémy. Podle pravidel školy se ti kurz může započítat mezi předměty, kterými splníš požadavky na výuku přírodních věd. A je toho mnohem víc! Web design, video making, keramika nebo Food Science jsou běžně volitelné předměty a ty si tak můžeš vybrat něco, k čemu ve své škole doma nemáš přístup.</p><h3>Nedrž se zkrátka</h3><p>Využij každou příležitost, kterou ti škola nabídne. Vyzkoušej předměty, které doma nemáš nebo se přidej do debatního klubu, i když ještě hledáš správná slova v angličtině. Právě takové malé kroky tě posunou. Získáš víc jistoty a možná objevíš něco, čemu se budeš chtít věnovat i po návratu.</p><p>Vyplň <a href=\"https://flag-intl.cz/apply\" rel=\"noopener noreferrer\" target=\"_blank\">nezávaznou přihlášku</a> a udělej první krok ke studiu na americké high school.</p><p><a href=\"https://flag-intl.cz/program/semester\" rel=\"noopener noreferrer\" target=\"_blank\">Semestrální pobyt v USA</a><br/><a href=\"https://flag-intl.cz/program/year\" rel=\"noopener noreferrer\" target=\"_blank\">Roční pobyt v USA</a></p><p><em>Článek původně vyšel na <a href=\"https://flag-intl.cz/blog/jak-vznika-rozvrh-na-americke-high-school\" target=\"_blank\" rel=\"noopener noreferrer\">flag-intl.cz</a>.</em></p>",
   },
   {
