@@ -63,7 +63,7 @@ export const consultants: Consultant[] = [
     slug: "ondrej-chmelir",
     name: "Ondřej Chmelíř",
     role: "Konzultant pro Oceánii",
-    description: "Práce na Novém Zélandu a v Kanadě",
+    description: "Studium na Novém Zélandu a v Kanadě",
     initials: "OC",
     image: ondrejChmelir,
     about:
