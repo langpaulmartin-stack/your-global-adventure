@@ -63,6 +63,7 @@ const Events = () => {
                   <img
                     src={event.image}
                     alt={event.title}
+                    style={{ objectPosition: event.imagePosition }}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                   <span
@@ -80,10 +81,12 @@ const Events = () => {
                       <Calendar className="h-4 w-4 text-primary" />
                       <span>{event.date}</span>
                     </div>
-                    <div className="flex items-center gap-2">
-                      <Clock className="h-4 w-4 text-primary" />
-                      <span>{event.time}</span>
-                    </div>
+                    {event.time && (
+                      <div className="flex items-center gap-2">
+                        <Clock className="h-4 w-4 text-primary" />
+                        <span>{event.time}</span>
+                      </div>
+                    )}
                     <div className="flex items-start gap-2">
                       <MapPin className="h-4 w-4 text-primary mt-0.5 shrink-0" />
                       <span>{event.location}</span>

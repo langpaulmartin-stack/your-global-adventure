@@ -5,7 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { useNavigate } from "react-router-dom";
-import { Plane, Users, Heart, ArrowRight, Quote, Send, Calendar, User, Flame, MapPin } from "lucide-react";
+import { Plane, Users, Heart, ArrowRight, Quote, Send, Calendar, Clock, User, Flame, MapPin } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { useState, useEffect } from "react";
 import { z } from "zod";
@@ -428,6 +428,7 @@ const Index = () => {
                   <img
                     src={event.image}
                     alt={event.title}
+                    style={{ objectPosition: event.imagePosition }}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                   <span
@@ -445,6 +446,12 @@ const Index = () => {
                       <Calendar className="h-4 w-4 text-primary" />
                       <span>{event.date}</span>
                     </div>
+                    {event.time && (
+                      <div className="flex items-center gap-2">
+                        <Clock className="h-4 w-4 text-primary" />
+                        <span>{event.time}</span>
+                      </div>
+                    )}
                     <div className="flex items-start gap-2">
                       <MapPin className="h-4 w-4 text-primary mt-0.5 shrink-0" />
                       <span>{event.location}</span>

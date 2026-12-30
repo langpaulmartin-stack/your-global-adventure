@@ -1,8 +1,7 @@
-import usaImage from "@/assets/usa.jpg";
-import campusImage from "@/assets/hero-students-campus.jpg";
-import friendsImage from "@/assets/hero-friends.jpg";
-import workImage from "@/assets/hero-work.jpg";
-import aboutImage from "@/assets/hero-about.jpg";
+import lockersImage from "@/assets/kalendar-skolni-skrinky.jpg.asset.json";
+import studentsImage from "@/assets/kalendar-tri-studenti.jpg.asset.json";
+import motherImage from "@/assets/kalendar-studentka-maminka.png.asset.json";
+import familyImage from "@/assets/kalendar-rodina.jpeg.asset.json";
 
 export type EventTag =
   | "Studium v zahraničí"
@@ -14,68 +13,61 @@ export interface CalendarEvent {
   id: string;
   title: string;
   date: string;
-  time: string;
+  time?: string;
   location: string;
   description: string;
   image: string;
+  imagePosition: string;
   tag: EventTag;
 }
 
 export const events: CalendarEvent[] = [
   {
-    id: "infoschuzka-usa",
-    title: "Infoschůzka o studiu v USA",
-    date: "15. ledna 2026",
-    time: "17:00",
-    location: "Praha, kancelář Studuj v zahraničí",
+    id: "beseda-jatecni",
+    title: "Beseda o studiu v zahraničí",
+    date: "8. ledna 2027",
+    location: "Gymnázium Jateční, Ústí nad Labem",
     description:
-      "Dozvíte se vše o ročním studijním pobytu na americké střední škole — průběh programu, ceny, termíny i podmínky přijetí.",
-    image: usaImage,
-    tag: "Studium v zahraničí",
-  },
-  {
-    id: "infoschuzka-zahranici",
-    title: "Infoschůzka o studiu v zahraničí",
-    date: "29. ledna 2026",
-    time: "17:30",
-    location: "Online (Zoom)",
-    description:
-      "Představíme všechny destinace, programy a možnosti studia v zahraničí pro středoškoláky. Prostor pro vaše dotazy.",
-    image: campusImage,
-    tag: "Studium v zahraničí",
-  },
-  {
-    id: "prezentace-voderadska",
-    title: "Prezentace na Gymnáziu Voděradská",
-    date: "12. února 2026",
-    time: "10:00",
-    location: "Gymnázium Voděradská, Praha 10",
-    description:
-      "Přijdeme přímo do školy a studentům představíme příležitosti pro studium v zahraničí během středoškolských let.",
-    image: friendsImage,
+      "Beseda pro studenty Gymnázia Jateční o možnostech studia v zahraničí během středoškolských let.",
+    image: lockersImage.url,
+    imagePosition: "center 25%",
     tag: "Prezentace na škole",
   },
   {
-    id: "prace-au-pair",
-    title: "Webinář: Au pair v USA krok za krokem",
-    date: "26. února 2026",
-    time: "18:00",
-    location: "Online (Zoom)",
+    id: "infoschuzka-zahranici-leden",
+    title: "Online infoschůzka o studiu v zahraničí",
+    date: "14. ledna 2027",
+    time: "18:00–19:00",
+    location: "Online",
     description:
-      "Jak se přihlásit do programu Au pair v USA, jaké jsou požadavky a co vás čeká během pobytu u hostitelské rodiny.",
-    image: workImage,
-    tag: "Práce v zahraničí",
+      "Představíme všechny destinace, programy a možnosti studia v zahraničí pro středoškoláky. Prostor pro vaše dotazy.",
+    image: studentsImage.url,
+    imagePosition: "center 50%",
+    tag: "Studium v zahraničí",
   },
   {
-    id: "dobrovolnictvi-info",
-    title: "Infoschůzka: Dobrovolnictví v zahraničí",
-    date: "12. března 2026",
-    time: "17:00",
-    location: "Praha, kancelář Studuj v zahraničí",
+    id: "infoschuzka-britanie-irsko",
+    title: "Online infoschůzka o studiu ve Velké Británii a Irsku",
+    date: "28. ledna 2027",
+    time: "18:00–19:00",
+    location: "Online",
     description:
-      "Možnosti dobrovolnických projektů v Evropě i mimo ni — od krátkodobých workcampů po dlouhodobé programy.",
-    image: aboutImage,
-    tag: "Dobrovolnictví",
+      "Představíme možnosti studia na střední škole ve Velké Británii a Irsku. Prostor pro vaše dotazy.",
+    image: motherImage.url,
+    imagePosition: "center 15%",
+    tag: "Studium v zahraničí",
+  },
+  {
+    id: "infoschuzka-zahranici-unor",
+    title: "Online infoschůzka o studiu v zahraničí",
+    date: "11. února 2027",
+    time: "18:00–19:00",
+    location: "Online",
+    description:
+      "Představíme všechny destinace, programy a možnosti studia v zahraničí pro středoškoláky. Prostor pro vaše dotazy.",
+    image: familyImage.url,
+    imagePosition: "center 10%",
+    tag: "Studium v zahraničí",
   },
 ];
 
