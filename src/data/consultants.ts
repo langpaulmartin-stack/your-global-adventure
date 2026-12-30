@@ -67,9 +67,9 @@ export const consultants: Consultant[] = [
     initials: "OC",
     image: ondrejChmelir,
     about:
-      "Specializuji se na programy v Oceánii a Kanadě. Pomáhám s pracovními pobyty Working Holiday i s dlouhodobým studiem na střední škole na Novém Zélandu a v Austrálii.",
+      "Specializuji se na programy v Oceánii a Kanadě. Pomáhám studentům s výběrem správné školy a s přípravou na dlouhodobé studium na střední škole na Novém Zélandu a v Kanadě.",
     experience:
-      "Sám jsem strávil rok na Novém Zélandu na pracovním vízu a později několik měsíců cestoval po Kanadě. Znám místní reálie, pracovní trh i to, jak vypadá běžný den v hostitelské rodině.",
+      "Sám jsem strávil rok na střední škole na Novém Zélandu a později několik měsíců studoval a cestoval po Kanadě. Znám místní reálie i to, jak vypadá běžný den v hostitelské rodině.",
     motivation:
       "Oceánie není jen krásná příroda — je to životní styl, který tě naučí pokoře a vděčnosti. Chci, aby tuhle zkušenost zažilo co nejvíc mladých Čechů.",
   },
