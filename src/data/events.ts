@@ -28,7 +28,7 @@ export const events: CalendarEvent[] = [
     date: "8. ledna 2027",
     location: "Gymnázium Jateční, Ústí nad Labem",
     description:
-      "Beseda pro studenty Gymnázia Jateční o možnostech studia v zahraničí během středoškolských let.",
+      "Beseda pro studenty Gymnázia Jateční o možnostech studia v zahraničí. Tříměsíční, semestrální a roční programy.",
     image: lockersImage.url,
     imagePosition: "center 25%",
     tag: "Prezentace na škole",
@@ -52,7 +52,7 @@ export const events: CalendarEvent[] = [
     time: "18:00–19:00",
     location: "Online",
     description:
-      "Představíme možnosti studia na střední škole ve Velké Británii a Irsku. Prostor pro vaše dotazy.",
+      "Tři měsíce, semstr nebo rok studia ve Velké Británii a Irsku. Nebo v obou zemích v rámci jednoho programu.",
     image: motherImage.url,
     imagePosition: "center 15%",
     tag: "Studium v zahraničí",
