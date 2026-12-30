@@ -44,7 +44,7 @@ const Events = () => {
           <div className="max-w-3xl mx-auto text-center space-y-4 text-white">
             <h1 className="text-5xl md:text-6xl font-bold">Kalendář akcí</h1>
             <p className="text-xl">
-              Připravované infoschůzky, webináře a prezentace ze světa studia a práce v zahraničí
+              Připravované infoschůzky a prezentace ze světa studia na střední škole v zahraničí.
             </p>
           </div>
         </div>
